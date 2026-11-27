@@ -1,4 +1,4 @@
-# My Projects -
+# My Projects
 1. Honey bee
 2. Tank game
 3. Turtle
